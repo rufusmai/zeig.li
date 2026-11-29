@@ -75,8 +75,10 @@ const getServices = () => {
 };
 
 /**
- * Starts Firebase and reCAPTCHA early: reCAPTCHA rates the visit better when
- * it has seen more of it than the moment of the click.
+ * Starts Firebase and reCAPTCHA once the visitor starts entering a url:
+ * reCAPTCHA rates the visit better when it has seen more of it than the moment
+ * of the click, but it reads the browser, so it may only run once the visitor
+ * uses the service (§ 25 TDDDG, see the privacy policy on rufusmai.com).
  */
 export const prepareFirebase = (): void => {
   getServices();

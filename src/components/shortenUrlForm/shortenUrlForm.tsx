@@ -52,9 +52,13 @@ const ShortenUrlForm = () => {
   // An unverified url may be sent again
   const urlValid = !problem || problem === 'unverified';
 
+  // Not on page load: the input is focused right away, so the first entered
+  // character is the first sign the visitor wants to shorten a link
   useEffect(() => {
-    prepareFirebase();
-  }, []);
+    if (urlSet) {
+      prepareFirebase();
+    }
+  }, [urlSet]);
 
   const reset = () => {
     setUrl('');
