@@ -44,7 +44,7 @@ const RootLayout = async ({ children }: LayoutProps<'/[locale]'>) => {
         </NextIntlClientProvider>
 
         <Script
-          src="https://datenkrake.rufusmai.com/umami.js"
+          src="https://datenkrake.rufusmai.com/script.js"
           data-website-id="45dab984-6297-4ce7-97f0-2e203a83260e"
           data-domains="zeig.li"
           strategy="afterInteractive"
