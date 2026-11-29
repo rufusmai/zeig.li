@@ -3,6 +3,7 @@ import { getTranslations } from 'next-intl/server';
 import { Suspense } from 'react';
 
 import ErrorDetails from '@/components/error/errorDetails';
+import SmallFooter from '@/components/layout/smallFooter';
 import SmallHeader from '@/components/layout/smallHeader';
 
 export const generateMetadata = async (): Promise<Metadata> => {
@@ -20,6 +21,8 @@ const ErrorPage = () => {
       <Suspense>
         <ErrorDetails />
       </Suspense>
+
+      <SmallFooter />
     </main>
   );
 };

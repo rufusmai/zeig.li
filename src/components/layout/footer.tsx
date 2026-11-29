@@ -1,5 +1,6 @@
 import { useLocale, useTranslations } from 'next-intl';
 
+import LegalLinks from '@/components/layout/legalLinks';
 import RufusmaiLogo from '@/components/layout/rufusmaiLogo';
 import { Link } from '@/i18n/navigation';
 import { LANGUAGE_NAMES, LOCALES } from '@/shared/locale';
@@ -32,6 +33,10 @@ const Footer = () => {
         >
           {t('github')}
         </a>
+        <span aria-hidden="true" className="mx-2">
+          ·
+        </span>
+        <LegalLinks />
         <span aria-hidden="true" className="mx-2">
           ·
         </span>

@@ -9,7 +9,9 @@
   },
   "Footer": {
     "by": "von",
-    "github": "Auf Github ansehen"
+    "github": "Auf Github ansehen",
+    "imprint": "Impressum",
+    "privacy": "Datenschutz"
   },
   "UrlInput": {
     "label": "Url kürzen",

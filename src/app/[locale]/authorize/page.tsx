@@ -3,6 +3,7 @@ import { getTranslations } from 'next-intl/server';
 import { Suspense } from 'react';
 
 import AuthorizeForm from '@/components/authorize/authorizeForm';
+import SmallFooter from '@/components/layout/smallFooter';
 import SmallHeader from '@/components/layout/smallHeader';
 
 export const generateMetadata = async (): Promise<Metadata> => {
@@ -20,6 +21,8 @@ const Authorize = () => {
       <Suspense>
         <AuthorizeForm />
       </Suspense>
+
+      <SmallFooter />
     </main>
   );
 };
